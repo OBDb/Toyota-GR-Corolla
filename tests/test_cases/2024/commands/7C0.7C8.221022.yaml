@@ -7,8 +7,8 @@ test_cases:
     GRCOROLLA_FUEL_LEVEL: 7.68
   response: 7C8056210220300
 - expected_values:
-    GRCOROLLA_FUEL_LEVEL: 15.35
-  response: 7C80562102205FF
+    GRCOROLLA_FUEL_LEVEL: 10.23
+  response: 7C80562102203FF
 - expected_values:
     GRCOROLLA_FUEL_LEVEL: 20.48
   response: 7C8056210220800
