@@ -103,7 +103,7 @@
   "signals": [
     {"id": "GRCOROLLA_EOT_700", "path": "Engine", "fmt": {"bix": 192, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature", "suggestedMetric": "intakeAirTemperature"}
   ]},
-{ "hdr": "700", "rax": "708", "cmd": {"22": "1084"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2027 },
+{ "hdr": "700", "rax": "708", "cmd": {"22": "1084"}, "freq": 1, "filter": { "to": 2021, "from": 2025 }, "dbgfilter": { "from": 2027 },
   "signals": [
     {"id": "GRCOROLLA_ROUGH_IDLE_CYL_1", "path": "Engine", "fmt": {           "len": 8, "max": 255, "unit": "degrees" }, "name": "Rough idle, cylinder 1"},
     {"id": "GRCOROLLA_ROUGH_IDLE_CYL_2", "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 255, "unit": "degrees" }, "name": "Rough idle, cylinder 2"},
@@ -300,11 +300,11 @@
   "signals": [
     {"id": "GRCOROLLA_ALT_DUTY_CYCLE", "path": "Engine", "fmt": { "len": 16, "max": 399, "div": 164, "unit": "percent" }, "name": "Alternator output duty cycle"}
   ]},
-{ "hdr": "700", "rax": "708", "cmd": {"22": "1620"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2027 },
+{ "hdr": "700", "rax": "708", "cmd": {"22": "1620"}, "freq": 1, "filter": { "to": 2021, "from": 2025 }, "dbgfilter": { "from": 2027 },
   "signals": [
     {"id": "GRCOROLLA_AT_LOCK_UP_STATE", "path": "Transmission", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Lock up state"}
   ]},
-{ "hdr": "700", "rax": "708", "cmd": {"22": "1621"}, "freq": 1, "dbgfilter": { "to": 2024, "from": 2027 },
+{ "hdr": "700", "rax": "708", "cmd": {"22": "1621"}, "freq": 1, "filter": { "to": 2021, "from": 2025 }, "dbgfilter": { "from": 2027 },
   "signals": [
     {"id": "GRCOROLLA_GEAR_700", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Gear", "suggestedMetric": "gear"}
   ]},
@@ -312,7 +312,7 @@
   "signals": [
     {"id": "GRCOROLLA_TRANS_SHIFT_ST_RAT", "path": "Transmission", "fmt": { "len": 16, "max": 15.999, "mul": 5333, "div": 21845000, "unit": "scalar" }, "name": "Transmission shift state ratio"}
   ]},
-{ "hdr": "700", "rax": "708", "cmd": {"22": "1627"}, "freq": 5, "dbgfilter": { "to": 2024, "from": 2027 },
+{ "hdr": "700", "rax": "708", "cmd": {"22": "1627"}, "freq": 5, "filter": { "to": 2021, "from": 2025 }, "dbgfilter": { "from": 2027 },
   "signals": [
     {"id": "GRCOROLLA_ATF_T_PAN_V3", "path": "Transmission", "fmt": { "len": 16, "max": 215, "min": -40, "div": 256, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature, pan var.3", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
