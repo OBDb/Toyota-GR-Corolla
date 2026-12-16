@@ -1,6 +1,9 @@
 command_id: 700.708.221019
 test_cases:
 - expected_values:
+    GRCOROLLA_INJECTION: DIRECT
+  response: '70807621019016E8000'
+- expected_values:
     GRCOROLLA_INJECTION: BOTH
   response: 70807621019023C8000
 - expected_values:

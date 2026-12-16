@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     GRCOROLLA_ATF_THERMAL_DEGRAD_EST: 387
   response: 7090562162B0183
+- expected_values:
+    GRCOROLLA_ATF_THERMAL_DEGRAD_EST: 406
+  response: 7090562162B0196

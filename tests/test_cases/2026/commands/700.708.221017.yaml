@@ -4,8 +4,8 @@ test_cases:
     GRCOROLLA_INJ_VOL: 0
   response: '708056210170000'
 - expected_values:
-    GRCOROLLA_INJ_VOL: 1.5175
-  response: 7080562101712F8
+    GRCOROLLA_INJ_VOL: 2.07969
+  response: 7080562101719FF
 - expected_values:
     GRCOROLLA_INJ_VOL: 6.58562
   response: '708056210175252'

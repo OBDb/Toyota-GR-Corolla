@@ -26,6 +26,11 @@ test_cases:
     70810086210A50000F7
     70821006C0000000000
 - expected_values:
+    GRCOROLLA_MISFIRE_CNT: 0
+  response: |-
+    70810086210A500010A
+    7082100780000000000
+- expected_values:
     GRCOROLLA_MISFIRE_CNT: 2
   response: |-
     70810086210A5020000
