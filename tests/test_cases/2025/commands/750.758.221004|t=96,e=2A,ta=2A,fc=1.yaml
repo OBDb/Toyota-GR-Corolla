@@ -20,10 +20,10 @@ test_cases:
     7582A10086210040000
     7582A21002000000000
 - expected_values:
-    GRCOROLLA_TT_RR: 23
+    GRCOROLLA_TT_RR: 7
   response: |-
     7582A10086210040000
-    7582A21003F00000000
+    7582A21002F00000000
 - expected_values:
     GRCOROLLA_TT_RL: -8
   response: |-
