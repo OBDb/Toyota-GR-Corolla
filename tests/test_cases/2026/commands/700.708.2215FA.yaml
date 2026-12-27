@@ -16,6 +16,9 @@ test_cases:
     GRCOROLLA_ALT_DUTY_CYCLE: 25.7561
   response: 708056215FA1080
 - expected_values:
+    GRCOROLLA_ALT_DUTY_CYCLE: 28.87805
+  response: 708056215FA1280
+- expected_values:
     GRCOROLLA_ALT_DUTY_CYCLE: 32
   response: 708056215FA1480
 - expected_values:
