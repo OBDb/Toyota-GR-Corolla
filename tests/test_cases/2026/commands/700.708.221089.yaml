@@ -7,6 +7,9 @@ test_cases:
     GRCOROLLA_EXHAUST_VVT_HOLD_LEARN_B1: 52.4413
   response: '708056210892192'
 - expected_values:
+    GRCOROLLA_EXHAUST_VVT_HOLD_LEARN_B1: 52.54504
+  response: 7080562108921A3
+- expected_values:
     GRCOROLLA_EXHAUST_VVT_HOLD_LEARN_B1: 52.64877
   response: 7080562108921B4
 - expected_values:
